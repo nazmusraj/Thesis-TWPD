@@ -1,0 +1,14 @@
+# MATLAB autosave, temp, and crash files
+*.asv
+*.m~
+matlab_crash_dump.*
+
+# Logs and OS junk
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python environments / cache
+__pycache__/
+.venv/
